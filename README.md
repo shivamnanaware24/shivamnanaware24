@@ -1,83 +1,107 @@
-<div align="center">
-  
-
+<!-- Animated Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:164e63&height=190&section=header&text=SHIVAM%20NANAWARE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descSize=17&descAlignY=65"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:2563eb&height=220&section=header&text=SHIVAM%20NANAWARE&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descSize=17&descAlignY=58"
     width="100%"
-    alt="Shivam Nanaware - Full Stack Developer"/>
+    alt="Shivam Nanaware Header"/>
 </p>
 
+<!-- Animated Typing Text -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Python+%7C+Web+Development+%7C+AI;Learning+%7C+Building+%7C+Growing;Turning+Ideas+Into+Applications"
+    alt="Typing SVG"/>
+</p>
+
+<!-- Social Links -->
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-nanaware">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:shivamnanaware@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/shivamnanaware24">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-238636?style=for-the-badge">
+  <img src="https://komarev.com/ghpvc/?username=shivamnanaware24&label=PROFILE%20VIEWS&color=0e7490&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-238636?style=for-the-badge" alt="Open to Opportunities"/>
 </p>
-
- 
-</div>
 
 ---
 
 
+
+
 ## 👨‍💻 About Me
 
-<div align="center">
-<table width="100%">
+<table>
 <tr>
-<td>
+<td width="60%" valign="top">
 
 ```bash
-$ whoami
+┌──(shivam㉿github)-[~]
+└─$ whoami
 
-Shivam Nanaware
-Computer Science Graduate
-Python & Web Developer
-Location: Maharashtra, India
+  Name       : Shivam Nanaware
+  Role       : Full Stack Developer
+  Education  : B.Sc. Computer Science
+  Location   : Maharashtra, India
 
-$ education
+└─$ focus
 
-B.Sc. Computer Science
+  > Python Development
+  > Data Science & AI
+  > Backend Development
+  > Building Real-World Projects
+
+└─$ mindset
+
+  Learn. Build. Improve.
+  Turning ideas into practical solutions.
+
+└─$ _
+```
+
+</td>
+<td width="40%" valign="top">
+
+### 🎓 Education
+
+**B.Sc. Computer Science**
+
 Sangola College
+
 P.A.H. Solapur University
-2023 - 2026
 
-$ current_focus
+2023 – 2026
 
-- Python Development
+---
+
+### 🚀 Currently Exploring
+
+- Python
 - Data Science
 - Artificial Intelligence
-- Backend Development
+- Backend Technologies
 
-$ interests
+---
 
-- Building practical applications
-- Problem solving
-- Learning new technologies
-- Exploring AI and data-driven solutions
+### 🤝 Open To
 
-$ status
-
-Open to learning, collaboration
-and entry-level technical opportunities.
-
-$ _
-```
+- Collaboration
+- Learning opportunities
+- Entry-level tech opportunities
 
 </td>
 </tr>
 </table>
-</div>
+
+---
+
 
 
 
