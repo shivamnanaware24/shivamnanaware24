@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<rect width="1100" height="250" rx="16" fill="#0d1117" stroke="#30363d"/>
+<path d="M0 48H1100" stroke="#30363d"/>
+<circle cx="24" cy="24" r="6" fill="#ff5f56"/><circle cx="46" cy="24" r="6" fill="#ffbd2e"/><circle cx="68" cy="24" r="6" fill="#27c93f"/>
+<text x="28" y="91" fill="#3fb950" font-family="monospace" font-size="20">$ whoami</text>
+<text x="155" y="91" fill="#e6edf3" font-family="monospace" font-size="20">Shivam Nanaware</text>
+<text x="28" y="132" fill="#3fb950" font-family="monospace" font-size="20">$ focus</text>
+<text x="155" y="132" fill="#c9d1d9" font-family="monospace" font-size="20">Python • Django • SQL • Web Development</text>
+<text x="28" y="173" fill="#3fb950" font-family="monospace" font-size="20">$ currently_learning</text>
+<text x="270" y="173" fill="#c9d1d9" font-family="monospace" font-size="20">Data Science • Artificial Intelligence</text>
+<text x="28" y="214" fill="#3fb950" font-family="monospace" font-size="20">$ location</text>
+<text x="155" y="214" fill="#c9d1d9" font-family="monospace" font-size="20">Maharashtra, India</text>
+</svg>
