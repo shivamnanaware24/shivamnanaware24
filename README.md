@@ -1,5 +1,27 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="Shivam Nanaware — Computer Science Graduate and Python & Web Developer" width="100%">
+  
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:164e63&height=190&section=header&text=SHIVAM%20NANAWARE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descSize=17&descAlignY=65"
+    width="100%"
+    alt="Shivam Nanaware - Full Stack Developer"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivam-nanaware">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:shivamnanaware@outlook.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://github.com/shivamnanaware24">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-238636?style=for-the-badge">
+</p>
 
   <p>
     <a href="https://www.linkedin.com/in/shivam-nanaware">
@@ -18,16 +40,56 @@
 
 ---
 
-### 👨‍💻 About me
 
-<img src="assets/terminal.svg" alt="Terminal introduction" width="100%">
+## 👨‍💻 About Me
 
-I'm a Computer Science graduate interested in building useful software with Python, web technologies and databases. I enjoy understanding problems, writing clear code and improving projects through practice.
+<div align="center">
+<table width="100%">
+<tr>
+<td>
 
-- 🎓 B.Sc. Computer Science — Sangola College, P.A.H. Solapur University
-- 🌱 Currently developing my skills in Python, Data Science and Artificial Intelligence
-- 💡 Interested in Python development, backend development and data-driven applications
-- 📍 Maharashtra, India
+```bash
+$ whoami
+
+Shivam Nanaware
+Computer Science Graduate
+Python & Web Developer
+Location: Maharashtra, India
+
+$ education
+
+B.Sc. Computer Science
+Sangola College
+P.A.H. Solapur University
+2023 - 2026
+
+$ current_focus
+
+- Python Development
+- Data Science
+- Artificial Intelligence
+- Backend Development
+
+$ interests
+
+- Building practical applications
+- Problem solving
+- Learning new technologies
+- Exploring AI and data-driven solutions
+
+$ status
+
+Open to learning, collaboration
+and entry-level technical opportunities.
+
+$ _
+```
+
+</td>
+</tr>
+</table>
+</div>
+
 
 
 ### 🧰 Technologies
@@ -118,9 +180,13 @@ I'm a Computer Science graduate interested in building useful software with Pyth
     alt="GitHub Activity Graph"/>
 </div>
 
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shivamnanaware24&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=shivamnanaware24&label=PROFILE%20VISITORS&color=0e75b6&style=for-the-badge"
+    alt="Profile visitors"/>
 </p>
+
 
 ---
 
