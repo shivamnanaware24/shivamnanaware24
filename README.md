@@ -13,7 +13,7 @@
     </a>
     <img src="https://img.shields.io/badge/Open_to-Opportunities-238636?style=for-the-badge" alt="Open to opportunities">
   </p>
-  <img src="https://komarev.com/ghpvc/?username=shivamnanaware24&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile views">
+ 
 </div>
 
 ---
@@ -129,7 +129,9 @@ I'm a Computer Science graduate interested in building useful software with Pyth
     alt="GitHub Activity Graph"/>
 </div>
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alsh007&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
 
 ---
 
