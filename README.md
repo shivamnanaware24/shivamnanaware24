@@ -94,21 +94,42 @@ I'm a Computer Science graduate interested in building useful software with Pyth
 - Gained exposure to data analysis, visualization and Generative AI concepts.
 
 
+
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=shivamnanaware24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Shivam's GitHub Stats"/>
 
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shivamnanaware24&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <!-- GitHub Stats -->
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=shivamnanaware24&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"
+    alt="GitHub Statistics"/>
+
+  <!-- Most Used Languages -->
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamnanaware24&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Top Languages"/>
+
 </div>
 
+<br/>
+
+<!-- Contribution Streak -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=shivamnanaware24&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=shivamnanaware24&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"/>
 </div>
 
+<br/>
+
+<!-- Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamnanaware24&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Activity Graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=shivamnanaware24&theme=tokyo-night&hide_border=true&area=true"
+    width="95%"
+    alt="GitHub Activity Graph"/>
 </div>
+
 
 
 ---
