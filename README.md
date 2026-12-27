@@ -1,5 +1,6 @@
 <div align="center">
   
+
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:164e63&height=190&section=header&text=SHIVAM%20NANAWARE&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descSize=17&descAlignY=65"
@@ -23,18 +24,6 @@
   <img src="https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-238636?style=for-the-badge">
 </p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/shivam-nanaware">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:shivamnanaware@outlook.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-    </a>
-    <a href="https://github.com/shivamnanaware24">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    </a>
-    <img src="https://img.shields.io/badge/Open_to-Opportunities-238636?style=for-the-badge" alt="Open to opportunities">
-  </p>
  
 </div>
 
