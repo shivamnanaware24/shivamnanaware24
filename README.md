@@ -93,14 +93,23 @@ I'm a Computer Science graduate interested in building useful software with Pyth
 - Completed practical data analytics job simulations and business-focused tasks.
 - Gained exposure to data analysis, visualization and Generative AI concepts.
 
-### 📈 GitHub
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/shivamnanaware24?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-  </a>
-  <p><sub>GitHub's contribution calendar is available directly below this profile README.</sub></p>
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=shivamnanaware24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Shivam's GitHub Stats"/>
+
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shivamnanaware24&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=shivamnanaware24&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamnanaware24&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Activity Graph"/>
+</div>
+
 
 ---
 
