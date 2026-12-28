@@ -1,17 +1,10 @@
-<!-- Animated Header -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:2563eb&height=220&section=header&text=SHIVAM%20NANAWARE&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Graduate&descSize=17&descAlignY=58"
+    src="./assets/banner.svg"
     width="100%"
-    alt="Shivam Nanaware Header"/>
+    alt="Shivam Nanaware - Computer Science Graduate"/>
 </p>
 
-<!-- Animated Typing Text -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Python+%7C+Web+Development+%7C+AI;Learning+%7C+Building+%7C+Growing;Turning+Ideas+Into+Applications"
-    alt="Typing SVG"/>
-</p>
 
 <!-- Social Links -->
 <p align="center">
