@@ -35,61 +35,32 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
-
-```bash
-┌──(shivam㉿github)-[~]
-└─$ whoami
-
-  Name       : Shivam Nanaware
-  Role       : Full Stack Developer
-  Education  : B.Sc. Computer Science
-  Location   : Maharashtra, India
-
-└─$ focus
-
-  > Python Development
-  > Data Science & AI
-  > Backend Development
-  > Building Real-World Projects
-
-└─$ mindset
-
-  Learn. Build. Improve.
-  Turning ideas into practical solutions.
-
-└─$ _
-```
-
+<td width="58%" valign="top">
+  <img src="./about-terminal.svg" width="100%" alt="Shivam Nanaware Terminal Profile" />
 </td>
-<td width="40%" valign="top">
+<td width="42%" valign="top">
 
 ### 🎓 Education
-
-**B.Sc. Computer Science**
-
-Sangola College
-
-P.A.H. Solapur University
-
-2023 – 2026
+**B.Sc. Computer Science**  
+Sangola College · P.A.H. Solapur University  
+`2023 – 2026`
 
 ---
 
 ### 🚀 Currently Exploring
-
-- Python
-- Data Science
-- Artificial Intelligence
-- Backend Technologies
+<p>
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=eab308" alt="Python" />
+  <img src="https://img.shields.io/badge/Data_Science-18181b?style=flat-square&logo=pandas&logoColor=eab308" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-18181b?style=flat-square&logo=openai&logoColor=eab308" alt="AI" />
+  <img src="https://img.shields.io/badge/Backend_Tech-18181b?style=flat-square&logo=django&logoColor=eab308" alt="Backend" />
+</p>
 
 ---
 
 ### 🤝 Open To
-
-- Collaboration
-- Learning opportunities
-- Entry-level tech opportunities
+- **Collaboration** on full-stack & AI projects
+- **Learning opportunities** & mentorship
+- **Entry-level tech roles** & internships
 
 </td>
 </tr>
