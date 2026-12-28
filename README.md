@@ -196,7 +196,13 @@ P.A.H. Solapur University
 
 ---
 
-<div align="center">
-  <b>Thanks for visiting my profile.</b><br>
-  Always learning. Always building. Always improving.
-</div>
+
+---
+
+<p align="center">
+  <img
+    src="./assets/footer.svg"
+    width="100%"
+    alt="Thanks for visiting my GitHub profile"/>
+</p>
+
