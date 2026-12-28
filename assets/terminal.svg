@@ -1,13 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
-<rect width="1100" height="250" rx="16" fill="#0d1117" stroke="#30363d"/>
-<path d="M0 48H1100" stroke="#30363d"/>
-<circle cx="24" cy="24" r="6" fill="#ff5f56"/><circle cx="46" cy="24" r="6" fill="#ffbd2e"/><circle cx="68" cy="24" r="6" fill="#27c93f"/>
-<text x="28" y="91" fill="#3fb950" font-family="monospace" font-size="20">$ whoami</text>
-<text x="155" y="91" fill="#e6edf3" font-family="monospace" font-size="20">Shivam Nanaware</text>
-<text x="28" y="132" fill="#3fb950" font-family="monospace" font-size="20">$ focus</text>
-<text x="155" y="132" fill="#c9d1d9" font-family="monospace" font-size="20">Python • Django • SQL • Web Development</text>
-<text x="28" y="173" fill="#3fb950" font-family="monospace" font-size="20">$ currently_learning</text>
-<text x="270" y="173" fill="#c9d1d9" font-family="monospace" font-size="20">Data Science • Artificial Intelligence</text>
-<text x="28" y="214" fill="#3fb950" font-family="monospace" font-size="20">$ location</text>
-<text x="155" y="214" fill="#c9d1d9" font-family="monospace" font-size="20">Maharashtra, India</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="60%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#181510" />
+    </linearGradient>
+
+    
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#121215" />
+    </linearGradient>
+
+    
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fef08a" stop-opacity="1" />
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="tGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="termClip">
+      <rect width="560" height="380" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+      font-size: 13px;
+    }
+    .title {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 11.5px;
+    }
+
+    /* Blinking Cursor */
+    .cursor {
+      animation: blink 1.05s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Top Gold Shimmer Sweep */
+    .shimmer-bar {
+      stroke-dasharray: 85 475;
+      animation: sweepGold 4.8s ease-in-out infinite;
+    }
+    @keyframes sweepGold {
+      from { stroke-dashoffset: 560; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* Live Status Pulse */
+    .status-pulse {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    
+    <rect width="560" height="380" fill="url(#termBg)" />
+
+    
+    <rect width="560" height="36" fill="url(#headerBg)" />
+    <line x1="0" y1="36" x2="560" y2="36" stroke="#27272a" stroke-width="1" />
+
+    
+    <line x1="0" y1="1.5" x2="560" y2="1.5" stroke="#422006" stroke-width="2" />
+    <line x1="0" y1="1.5" x2="560" y2="1.5" stroke="url(#goldShimmer)" stroke-width="2" class="shimmer-bar" filter="url(#tGlow)" />
+
+    
+    <circle cx="22" cy="18" r="5.5" fill="#ef4444" fill-opacity="0.85" />
+    <circle cx="40" cy="18" r="5.5" fill="#eab308" fill-opacity="0.9" />
+    <circle cx="58" cy="18" r="5.5" fill="#22c55e" fill-opacity="0.85" />
+
+    
+    <text x="280" y="22" text-anchor="middle" fill="#a1a1aa" class="title">shivam@github — zsh</text>
+
+    
+    <g transform="translate(24, 62)" class="mono">
+      
+      <text x="0" y="0">
+        <tspan fill="#71717a">┌──(</tspan><tspan fill="#eab308" font-weight="600">shivam㉿github</tspan><tspan fill="#71717a">)-[</tspan><tspan fill="#fef08a">~</tspan><tspan fill="#71717a">]</tspan>
+      </text>
+      <text x="0" y="20">
+        <tspan fill="#71717a">└─$ </tspan><tspan fill="#f4f4f5">cat profile.yml</tspan>
+      </text>
+
+      
+      <text x="0" y="50">
+        <tspan fill="#eab308">name</tspan><tspan fill="#71717a">: </tspan><tspan fill="#f4f4f5">"Shivam Nanaware"</tspan>
+      </text>
+      <text x="0" y="72">
+        <tspan fill="#eab308">role</tspan><tspan fill="#71717a">: </tspan><tspan fill="#f4f4f5">"Full-Stack Developer"</tspan>
+      </text>
+      <text x="0" y="94">
+        <tspan fill="#eab308">location</tspan><tspan fill="#71717a">: </tspan><tspan fill="#f4f4f5">"Maharashtra, India"</tspan>
+      </text>
+
+      
+      <text x="0" y="124">
+        <tspan fill="#eab308">focus</tspan><tspan fill="#71717a">:</tspan>
+      </text>
+      <text x="14" y="146">
+        <tspan fill="#ca8a04">- </tspan><tspan fill="#e4e4e7">"Python &amp; Backend Development"</tspan>
+      </text>
+      <text x="14" y="168">
+        <tspan fill="#ca8a04">- </tspan><tspan fill="#e4e4e7">"Data Science &amp; AI"</tspan>
+      </text>
+      <text x="14" y="190">
+        <tspan fill="#ca8a04">- </tspan><tspan fill="#e4e4e7">"Building Real-World Projects"</tspan>
+      </text>
+
+      
+      <text x="0" y="220">
+        <tspan fill="#eab308">mindset</tspan><tspan fill="#71717a">: &gt;</tspan>
+      </text>
+      <text x="14" y="242" fill="#d4d4d8">Learn. Build. Improve.</text>
+      <text x="14" y="262" fill="#d4d4d8">Turning ideas into practical solutions.</text>
+
+      
+      <circle cx="6" cy="285" r="3.5" fill="#eab308" class="status-pulse" filter="url(#tGlow)" />
+      <text x="18" y="289">
+        <tspan fill="#eab308">status</tspan><tspan fill="#71717a">: </tspan><tspan fill="#fef08a">"Open to opportunities"</tspan>
+      </text>
+
+      
+      <text x="0" y="308">
+        <tspan fill="#71717a">└─$ </tspan>
+      </text>
+      <rect x="36" y="296" width="8" height="14" rx="1.5" fill="#eab308" class="cursor" filter="url(#tGlow)" />
+    </g>
+
+    
+    <rect x="0.5" y="0.5" width="559" height="379" rx="12" fill="none" stroke="#422006" stroke-width="1" />
+  </g>
 </svg>
