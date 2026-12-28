@@ -197,12 +197,12 @@ P.A.H. Solapur University
 ---
 
 
----
 
 <p align="center">
   <img
-    src="./assets/footer.svg"
+    src="https://raw.githubusercontent.com/shivamnanaware24/shivamnanaware24/main/assets/footer.svg"
     width="100%"
     alt="Thanks for visiting my GitHub profile"/>
 </p>
+
 
