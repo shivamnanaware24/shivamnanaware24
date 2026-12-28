@@ -97,19 +97,6 @@
   </tr>
 </table>
 
-### 🏅 Certifications
-
-- **Microsoft Certified: Azure Fundamentals (AZ-900)** — January 2026
-- **Cognitive Class** — Python for Data Science
-
-### 💼 Virtual experience
-
-**Data Analytics — Deloitte & Tata (Forage)**
-
-- Completed practical data analytics job simulations and business-focused tasks.
-- Gained exposure to data analysis, visualization and Generative AI concepts.
-
-
 
 ## 📊 GitHub Stats
 
@@ -152,6 +139,35 @@
     alt="Profile visitors"/>
 </p>
 
+
+## 🏅 Certifications & Virtual Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Certifications
+
+- **Azure Fundamentals (AZ-900)**<br/>
+  <sub>Microsoft Certified · January 2026</sub>
+
+- **Python for Data Science**<br/>
+  <sub>Cognitive Class</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### Virtual Experience
+
+**Data Analytics** · *Deloitte & Tata*<br/>
+<sub>Forage Job Simulation</sub>
+
+- Completed practical analytics and business-focused tasks.
+- Exposure to data analysis, visualization, and Generative AI concepts.
+
+</td>
+</tr>
+</table>
 
 ---
 
