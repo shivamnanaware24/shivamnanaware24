@@ -34,18 +34,20 @@
 
 
 
+
 ## 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="48%" valign="middle">
-  <img src="./assets/terminal.svg" width="100%" alt="Shivam Nanaware Terminal Profile"/>
-</td>
 <td width="52%" valign="middle">
-  <img src="./assets/about-info.svg" width="100%" alt="Shivam Nanaware Profile Overview"/>
+  <img src="./assets/terminal.svg" width="100%" height="450" alt="Shivam Nanaware Terminal Profile"/>
+</td>
+<td width="48%" valign="middle">
+  <img src="./assets/about-info.svg" width="100%" height="450" alt="Shivam Nanaware Profile Overview"/>
 </td>
 </tr>
 </table>
+
 
 
 
