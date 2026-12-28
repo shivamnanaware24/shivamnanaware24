@@ -34,39 +34,9 @@
 
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="55%" valign="middle">
-  <img src="./assets/terminal.svg" width="100%" alt="Shivam Nanaware Terminal Profile" />
-</td>
-<td width="45%" valign="middle">
-
-### 🎓 Education
-
-**B.Sc. Computer Science**
-
-Sangola College  
-P.A.H. Solapur University  
-`2023 – 2026`
-
-### 🚀 Currently Exploring
-
-<p>
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=eab308" alt="Python"/>
-  <img src="https://img.shields.io/badge/Data_Science-18181b?style=flat-square&logo=pandas&logoColor=eab308" alt="Data Science"/>
-  <img src="https://img.shields.io/badge/AI-18181b?style=flat-square&logo=openai&logoColor=eab308" alt="AI"/>
-  <img src="https://img.shields.io/badge/Django-18181b?style=flat-square&logo=django&logoColor=eab308" alt="Django"/>
-</p>
-
-### 🤝 Open To
-
-- Collaboration on Python and AI projects
-- Learning and mentorship opportunities
-- Entry-level technical roles
-
-</td>
-</tr>
-</table>
+<img src="./assets/profile-info.svg"
+     width="100%"
+     alt="Shivam Nanaware Profile Overview"/>
 
 
 ---
