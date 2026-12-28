@@ -34,7 +34,7 @@
 
 ## 👨‍💻 About Me
 
-<img src="./assets/profile-info.svg"
+<img src="./assets/about-info.svg"
      width="100%"
      alt="Shivam Nanaware Profile Overview"/>
 
