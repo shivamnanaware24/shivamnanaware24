@@ -36,7 +36,7 @@
 <table>
 <tr>
 <td width="58%" valign="top">
-  <img src="./about-terminal.svg" width="100%" alt="Shivam Nanaware Terminal Profile" />
+  <img src="./terminal.svg" width="100%" alt="Shivam Nanaware Terminal Profile" />
 </td>
 <td width="42%" valign="top">
 
