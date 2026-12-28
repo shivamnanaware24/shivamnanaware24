@@ -92,7 +92,7 @@
       <h3>📚 NotesHub</h3>
       <p>An academic note-sharing web application with user authentication, database management and multi-user access.</p>
       <p><sub>PHP · MySQL · HTML · CSS</sub></p>
-      <a href="https://github.com/shivamnanaware24/Notesbuddy-draft">View repository →</a>
+      <a href="https://github.com/shivamnanaware24/NotesHub-v0">View repository →</a>
     </td>
   </tr>
 </table>
