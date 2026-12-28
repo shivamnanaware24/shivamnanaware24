@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldFooterBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#15130f" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0" />
+      <stop offset="50%" stop-color="#eab308" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="gfGlow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+
+    /* Top Gold Sweep */
+    .gold-sweep {
+      stroke-dasharray: 80 320;
+      animation: sweep 4s linear infinite;
+    }
+    @keyframes sweep {
+      from { stroke-dashoffset: 400; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* Dual Animated Gold Waves */
+    .wave-flow-1 {
+      stroke-dasharray: 120 280;
+      animation: waveMove 3.5s linear infinite;
+    }
+    .wave-flow-2 {
+      stroke-dasharray: 90 310;
+      animation: waveMoveRev 4.2s linear infinite;
+    }
+    @keyframes waveMove {
+      from { stroke-dashoffset: 400; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes waveMoveRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 400; }
+    }
+
+    /* Pulsing Center Diamond */
+    .diamond-pulse {
+      transform-origin: 500px 80px;
+      animation: dPulse 2.8s ease-in-out infinite;
+    }
+    @keyframes dPulse {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50% { transform: scale(1.22); opacity: 1; }
+    }
+  </style>
+
+  <rect width="1000" height="110" rx="14" fill="url(#goldFooterBg)" stroke="#422006" stroke-width="1" />
+
+  
+  <line x1="60" y1="20" x2="940" y2="20" stroke="url(#goldLine)" stroke-width="1" />
+  <line x1="60" y1="20" x2="940" y2="20" stroke="#fef08a" stroke-width="1.8" class="gold-sweep" filter="url(#gfGlow)" />
+
+  
+  <text x="500" y="52" text-anchor="middle" font-size="14" fill="#f4f4f5" class="sans">
+    Thanks for visiting — Keep Learning, Building & Growing.
+  </text>
+
+  
+  <g>
+    
+    <path d="M 140 80 Q 320 66 500 80 T 860 80" fill="none" stroke="#713f12" stroke-opacity="0.45" stroke-width="1.2" />
+    <path d="M 140 80 Q 320 94 500 80 T 860 80" fill="none" stroke="#713f12" stroke-opacity="0.45" stroke-width="1.2" />
+
+    
+    <path d="M 140 80 Q 320 66 500 80 T 860 80" fill="none" stroke="#eab308" stroke-width="1.8" class="wave-flow-1" filter="url(#gfGlow)" />
+    <path d="M 140 80 Q 320 94 500 80 T 860 80" fill="none" stroke="#fef08a" stroke-width="1.5" class="wave-flow-2" filter="url(#gfGlow)" />
+
+    
+    <polygon points="500,72 508,80 500,88 492,80" fill="#eab308" fill-opacity="0.35" stroke="#fef08a" stroke-width="1.2" class="diamond-pulse" filter="url(#gfGlow)" />
+  </g>
+</svg>
